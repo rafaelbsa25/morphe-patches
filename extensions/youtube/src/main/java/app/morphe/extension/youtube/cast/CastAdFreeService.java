@@ -370,6 +370,7 @@ public final class CastAdFreeService extends Service {
                     session.update(status);
                 }
                 CastMenuLounge.onMediaStatus(status);
+                LocalAudioOutput.onMediaStatus(status);
                 String state = status.optString("playerState");
                 if (state.equals("PLAYING") || state.equals("PAUSED")) {
                     started = true;
@@ -468,6 +469,7 @@ public final class CastAdFreeService extends Service {
     }
 
     private void closeCast(boolean stopReceiverApp) {
+        LocalAudioOutput.stop();
         nextVideo.set(null);
         Thread thread = worker;
         worker = null;
