@@ -215,6 +215,11 @@ Pasta de exportação: %s"</string>
   <string name="morphe_hold_gesture_speed_swipe_summary">Após tocar e segurar, arraste para a esquerda para reproduzir mais devagar e para a direita para reproduzir mais rápido. Quanto mais longe, mais a velocidade muda até que o dedo retorne</string>
   <string name="morphe_hold_gesture_unlock_on_video_change_title">Destravar quando o vídeo mudar</string>
   <string name="morphe_hold_gesture_unlock_on_video_change_summary">Uma velocidade travada termina quando outro vídeo começa</string>
+  <!-- interaction.localaudio.localAudioOutputPatch -->
+  <string name="morphe_local_audio_output_title">Saída de áudio local</string>
+  <string name="morphe_local_audio_output_summary">Continua reproduzindo o áudio do vídeo neste dispositivo durante a transmissão para outra tela. Funciona com os dispositivos Cast sem anúncios das configurações de transmissão</string>
+  <string name="morphe_local_audio_output_failed">Não foi possível reproduzir o áudio neste dispositivo. O vídeo continua na TV</string>
+  <string name="morphe_local_audio_output_unavailable">O áudio deste vídeo não pode ser reproduzido neste dispositivo durante a transmissão</string>
   <!-- interaction.loop.loopCountPatch -->
   <string name="morphe_loop_count_screen_title">Repetições</string>
   <string name="morphe_loop_count_screen_summary">Escolha quantas vezes repetir um vídeo antes do próximo </string>
