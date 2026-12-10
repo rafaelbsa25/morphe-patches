@@ -355,6 +355,7 @@ public final class CastAdFreeService extends Service {
             return null;
         }
         showPlaybackNotification(streams.title);
+        LocalAudioOutput.onVideoPlaying(this, streams);
         return listener;
     }
 
