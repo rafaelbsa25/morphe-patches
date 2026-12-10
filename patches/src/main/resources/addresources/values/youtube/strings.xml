@@ -239,6 +239,12 @@ Export folder: %s"</string>
     <string name="morphe_hold_gesture_unlock_on_video_change_title">Unlock when the video changes</string>
     <string name="morphe_hold_gesture_unlock_on_video_change_summary">A locked speed ends when another video starts</string>
 
+    <!-- interaction.localaudio.localAudioOutputPatch -->
+    <string name="morphe_local_audio_output_title">Local Audio Output</string>
+    <string name="morphe_local_audio_output_summary">Continue playing video audio on this device while casting to another screen. Works with the Cast devices without ads of the Casting settings</string>
+    <string name="morphe_local_audio_output_failed">Could not play the audio on this device. The video keeps playing on the TV</string>
+    <string name="morphe_local_audio_output_unavailable">The audio of this video cannot be played on this device while casting</string>
+
     <!-- interaction.loop.loopCountPatch -->
     <string name="morphe_loop_count_screen_title">Loop count</string>
     <string name="morphe_loop_count_screen_summary">Choose how many times a video loops before the next video</string>
